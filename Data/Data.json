@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "gift": "Spotify Premium",
+        "tipo": "Suscripción",
+        "tiempo": "Un mes",
+        "precio": 150,
+        "imagen": "https://picsum.photos/200/200?random=1"
+    },
+    {
+        "id": 2,
+        "gift": "Xbox Game Pass",
+        "tipo": "Suscripción",
+        "tiempo": "Tres meses",
+        "precio": 450,
+        "imagen": "https://picsum.photos/200/200?random=2"
+    },
+    {
+        "id": 3,
+        "gift": "Amazon Gift Card",
+        "tipo": "Compra",
+        "tiempo": "Permanente",
+        "precio": 500,
+        "imagen": "https://picsum.photos/200/200?random=3"
+    },
+    {
+        "id": 4,
+        "gift": "Netflix Premium",
+        "tipo": "Suscripción",
+        "tiempo": "Un mes",
+        "precio": 200,
+        "imagen": "https://picsum.photos/200/200?random=4"
+    },
+    {
+        "id": 5,
+        "gift": "PlayStation Plus",
+        "tipo": "Suscripción",
+        "tiempo": "Un año",
+        "precio": 1200,
+        "imagen": "https://picsum.photos/200/200?random=5"
+    }
+]

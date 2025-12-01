@@ -1,0 +1,71 @@
+/* css/styles.css */
+
+/* Variables para los colores extraídos de tu tema oscuro */
+:root {
+    --color-primary-accent: #8a2be2; /* Azul Violeta - Acento Principal */
+    --color-secondary-dark: #4b0082; /* Índigo - Acento Secundario/Bordes */
+    --color-background-main: #121212; /* Fondo principal */
+    --color-background-secondary: #1a1a1a; /* Fondo de Cards y Modal */
+    --color-text-light: #ffffff; /* Texto principal (Blanco) */
+}
+
+/* Aplicar el fondo principal y color de texto al cuerpo */
+body {
+    background-color: var(--color-background-main);
+    color: var(--color-text-light);
+}
+
+/* Estilos para los Cards y el Modal (Fondo Gris Oscuro) */
+.card, .modal-content {
+    background-color: var(--color-background-secondary) !important;
+    border: 1px solid var(--color-secondary-dark); 
+}
+
+/* Aplicar color de borde (Indigo) */
+.border-indigo-custom {
+    border-color: var(--color-secondary-dark) !important;
+}
+
+/* Título de la aplicación y modal (Acento Principal) */
+.text-primary-custom {
+    color: var(--color-primary-accent) !important;
+}
+
+/* Botones principales (Agregar/Actualizar) */
+.btn-primary-custom {
+    background-color: var(--color-primary-accent);
+    border-color: var(--color-primary-accent);
+    color: var(--color-text-light);
+    transition: background-color 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background-color: #a049ff;
+    border-color: #a049ff;
+}
+
+/* 💥 CORRECCIÓN DE VISIBILIDAD DE TEXTO EN INPUTS */
+.form-control, .form-select {
+    background-color: #222; 
+    color: var(--color-text-light) !important; 
+    border: 1px solid var(--color-secondary-dark);
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: #222;
+    border-color: var(--color-primary-accent);
+    box-shadow: 0 0 0 0.25rem rgba(138, 43, 226, 0.25);
+    color: var(--color-text-light) !important; 
+}
+
+/* Estilo de la tabla para el tema oscuro */
+.table-dark-custom {
+    --bs-table-bg: var(--color-background-secondary);
+    --bs-table-color: var(--color-text-light);
+    --bs-table-hover-bg: #2a2a2a; 
+}
+
+/* Botón de cerrar modal en blanco */
+.btn-close-white-custom {
+    filter: invert(1);
+}
